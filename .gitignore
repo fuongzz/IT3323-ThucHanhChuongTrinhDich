@@ -1,0 +1,14 @@
+.DS_Store
+
+# Sản phẩm biên dịch
+*.o
+*.out
+*.exe
+*.dSYM/
+*~
+kplc
+
+# Slide bài giảng (tài liệu của giảng viên, không công khai)
+*.pdf
+*.ppt
+*.pptx
